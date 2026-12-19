@@ -1,0 +1,371 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B10000000000000000000002 /* WordIslandApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000002 /* WordIslandApp.swift */; };
+		B10000000000000000000003 /* CurriculumModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000003 /* CurriculumModels.swift */; };
+		B10000000000000000000004 /* WordBankData.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000004 /* WordBankData.swift */; };
+		B10000000000000000000005 /* QuestionModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000005 /* QuestionModels.swift */; };
+		B10000000000000000000006 /* PlayerModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000006 /* PlayerModels.swift */; };
+		B10000000000000000000007 /* EnglishQuestionGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000007 /* EnglishQuestionGenerator.swift */; };
+		B10000000000000000000008 /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000008 /* AppStore.swift */; };
+		B10000000000000000000009 /* QuizSessionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000009 /* QuizSessionViewModel.swift */; };
+		B1000000000000000000000A /* SoundManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000000A /* SoundManager.swift */; };
+		B1000000000000000000000B /* HapticsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000000B /* HapticsManager.swift */; };
+		B1000000000000000000000C /* SpeechService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000000C /* SpeechService.swift */; };
+		B1000000000000000000000D /* SpeechRecognizerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000000D /* SpeechRecognizerService.swift */; };
+		B1000000000000000000000E /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000000E /* Theme.swift */; };
+		B1000000000000000000000F /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000000F /* ContentView.swift */; };
+		B10000000000000000000010 /* ParrotMascotView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000010 /* ParrotMascotView.swift */; };
+		B10000000000000000000011 /* EyeCareOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000011 /* EyeCareOverlayView.swift */; };
+		B10000000000000000000012 /* MapTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000012 /* MapTabView.swift */; };
+		B10000000000000000000013 /* QuizSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000013 /* QuizSessionView.swift */; };
+		B10000000000000000000014 /* PracticeTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000014 /* PracticeTabView.swift */; };
+		B10000000000000000000015 /* PetTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000015 /* PetTabView.swift */; };
+		B10000000000000000000016 /* ProfileTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000016 /* ProfileTabView.swift */; };
+		B10000000000000000000017 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000017 /* Assets.xcassets */; };
+		B10000000000000000000019 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000019 /* PrivacyInfo.xcprivacy */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A10000000000000000000001 /* WordIsland.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WordIsland.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10000000000000000000002 /* WordIslandApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordIslandApp.swift; sourceTree = "<group>"; };
+		A10000000000000000000003 /* CurriculumModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurriculumModels.swift; sourceTree = "<group>"; };
+		A10000000000000000000004 /* WordBankData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordBankData.swift; sourceTree = "<group>"; };
+		A10000000000000000000005 /* QuestionModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionModels.swift; sourceTree = "<group>"; };
+		A10000000000000000000006 /* PlayerModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerModels.swift; sourceTree = "<group>"; };
+		A10000000000000000000007 /* EnglishQuestionGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EnglishQuestionGenerator.swift; sourceTree = "<group>"; };
+		A10000000000000000000008 /* AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStore.swift; sourceTree = "<group>"; };
+		A10000000000000000000009 /* QuizSessionViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizSessionViewModel.swift; sourceTree = "<group>"; };
+		A1000000000000000000000A /* SoundManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundManager.swift; sourceTree = "<group>"; };
+		A1000000000000000000000B /* HapticsManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticsManager.swift; sourceTree = "<group>"; };
+		A1000000000000000000000C /* SpeechService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechService.swift; sourceTree = "<group>"; };
+		A1000000000000000000000D /* SpeechRecognizerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechRecognizerService.swift; sourceTree = "<group>"; };
+		A1000000000000000000000E /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		A1000000000000000000000F /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A10000000000000000000010 /* ParrotMascotView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParrotMascotView.swift; sourceTree = "<group>"; };
+		A10000000000000000000011 /* EyeCareOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EyeCareOverlayView.swift; sourceTree = "<group>"; };
+		A10000000000000000000012 /* MapTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapTabView.swift; sourceTree = "<group>"; };
+		A10000000000000000000013 /* QuizSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizSessionView.swift; sourceTree = "<group>"; };
+		A10000000000000000000014 /* PracticeTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeTabView.swift; sourceTree = "<group>"; };
+		A10000000000000000000015 /* PetTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetTabView.swift; sourceTree = "<group>"; };
+		A10000000000000000000016 /* ProfileTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileTabView.swift; sourceTree = "<group>"; };
+		A10000000000000000000017 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A10000000000000000000018 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A10000000000000000000019 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D10000000000000000000004 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C10000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				C10000000000000000000002 /* WordIsland */,
+				C10000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C10000000000000000000002 /* WordIsland */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000002 /* WordIslandApp.swift */,
+				C10000000000000000000004 /* Models */,
+				C10000000000000000000005 /* Engine */,
+				C10000000000000000000006 /* Audio */,
+				C10000000000000000000007 /* Views */,
+				A10000000000000000000017 /* Assets.xcassets */,
+				A10000000000000000000018 /* Info.plist */,
+				A10000000000000000000019 /* PrivacyInfo.xcprivacy */,
+			);
+			path = WordIsland;
+			sourceTree = "<group>";
+		};
+		C10000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000001 /* WordIsland.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C10000000000000000000004 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000003 /* CurriculumModels.swift */,
+				A10000000000000000000004 /* WordBankData.swift */,
+				A10000000000000000000005 /* QuestionModels.swift */,
+				A10000000000000000000006 /* PlayerModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		C10000000000000000000005 /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000007 /* EnglishQuestionGenerator.swift */,
+				A10000000000000000000008 /* AppStore.swift */,
+				A10000000000000000000009 /* QuizSessionViewModel.swift */,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+		C10000000000000000000006 /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				A1000000000000000000000A /* SoundManager.swift */,
+				A1000000000000000000000B /* HapticsManager.swift */,
+				A1000000000000000000000C /* SpeechService.swift */,
+				A1000000000000000000000D /* SpeechRecognizerService.swift */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		C10000000000000000000007 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A1000000000000000000000E /* Theme.swift */,
+				A1000000000000000000000F /* ContentView.swift */,
+				A10000000000000000000010 /* ParrotMascotView.swift */,
+				A10000000000000000000011 /* EyeCareOverlayView.swift */,
+				A10000000000000000000012 /* MapTabView.swift */,
+				A10000000000000000000013 /* QuizSessionView.swift */,
+				A10000000000000000000014 /* PracticeTabView.swift */,
+				A10000000000000000000015 /* PetTabView.swift */,
+				A10000000000000000000016 /* ProfileTabView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D10000000000000000000002 /* WordIsland */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E10000000000000000000002 /* Build configuration list for PBXNativeTarget "WordIsland" */;
+			buildPhases = (
+				D10000000000000000000003 /* Sources */,
+				D10000000000000000000004 /* Frameworks */,
+				D10000000000000000000005 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WordIsland;
+			productName = WordIsland;
+			productReference = A10000000000000000000001 /* WordIsland.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D10000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					D10000000000000000000002 = {
+						CreatedOnToolsVersion = 16.0;
+						DevelopmentTeam = G52H23284U;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = E10000000000000000000001 /* Build configuration list for PBXProject "WordIsland" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = zh-Hans;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				zh-Hans,
+				en,
+				Base,
+			);
+			mainGroup = C10000000000000000000001;
+			productRefGroup = C10000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D10000000000000000000002 /* WordIsland */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D10000000000000000000005 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10000000000000000000017 /* Assets.xcassets in Resources */,
+				B10000000000000000000019 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D10000000000000000000003 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10000000000000000000002 /* WordIslandApp.swift in Sources */,
+				B10000000000000000000003 /* CurriculumModels.swift in Sources */,
+				B10000000000000000000004 /* WordBankData.swift in Sources */,
+				B10000000000000000000005 /* QuestionModels.swift in Sources */,
+				B10000000000000000000006 /* PlayerModels.swift in Sources */,
+				B10000000000000000000007 /* EnglishQuestionGenerator.swift in Sources */,
+				B10000000000000000000008 /* AppStore.swift in Sources */,
+				B10000000000000000000009 /* QuizSessionViewModel.swift in Sources */,
+				B1000000000000000000000A /* SoundManager.swift in Sources */,
+				B1000000000000000000000B /* HapticsManager.swift in Sources */,
+				B1000000000000000000000C /* SpeechService.swift in Sources */,
+				B1000000000000000000000D /* SpeechRecognizerService.swift in Sources */,
+				B1000000000000000000000E /* Theme.swift in Sources */,
+				B1000000000000000000000F /* ContentView.swift in Sources */,
+				B10000000000000000000010 /* ParrotMascotView.swift in Sources */,
+				B10000000000000000000011 /* EyeCareOverlayView.swift in Sources */,
+				B10000000000000000000012 /* MapTabView.swift in Sources */,
+				B10000000000000000000013 /* QuizSessionView.swift in Sources */,
+				B10000000000000000000014 /* PracticeTabView.swift in Sources */,
+				B10000000000000000000015 /* PetTabView.swift in Sources */,
+				B10000000000000000000016 /* ProfileTabView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		E10000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		E10000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E10000000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = G52H23284U;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WordIsland/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cindy.WordIsland;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E10000000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = G52H23284U;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WordIsland/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cindy.WordIsland;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E10000000000000000000001 /* Build configuration list for PBXProject "WordIsland" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E10000000000000000000003 /* Debug */,
+				E10000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E10000000000000000000002 /* Build configuration list for PBXNativeTarget "WordIsland" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E10000000000000000000005 /* Debug */,
+				E10000000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D10000000000000000000001 /* Project object */;
+}
